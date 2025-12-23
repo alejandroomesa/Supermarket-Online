@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supermercado Online</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1 class="titulo">Supermercado Online</h1>
+        <nav class="nav">
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <a href="carrito.html" class="carrito" id="carrito-btn">🛒</a>
+            <div class="menu-btn" id="menu-btn">☰</div>
+        </nav>
+    </header>
+    <main>
+        <h2>Bienvenido a nuestro Supermercado Online</h2>
+        <section class="categorias-slider">
+            <h2>Categorías</h2>
+            <div class="slider">
+                <div class="categoria" data-categoria="frutas">
+                    <img src="img/frutas.jpg" alt="Frutas">
+                    <p>Frutas</p>
+                </div>
+                <div class="categoria" data-categoria="bebidas">
+                    <img src="img/bebidas.jpg" alt="Bebidas">
+                    <p>Bebidas</p>
+                </div>
+                <div class="categoria" data-categoria="limpieza">
+                    <img src="img/limpieza.jpg" alt="Limpieza">
+                    <p>Limpieza</p>
+                </div>
+                <div class="categoria" data-categoria="lacteos">
+                    <img src="img/lacteos.jpg" alt="Lácteos">
+                    <p>Lácteos</p>
+                </div>
+                <div class="categoria" data-categoria="snacks">
+                    <img src="img/snacks.jpg" alt="Snacks">
+                    <p>Snacks</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="ofertas-especiales">
+            <h2>Ofertas Especiales</h2>
+            <div class="ofertas">
+                <div class="oferta-item">
+                    <h3>Frutas y Verduras</h3>
+                    <p>Descuentos del 20% en frutas y verduras frescas.</p>
+                    <a href="oferta1.html" class="btn-oferta">Más información</a>
+                </div>
+                <div class="oferta-item">
+                    <h3>Lácteos</h3>
+                    <p>Compra 2 y lleva 3 en todos los productos lácteos.</p>
+                    <a href="oferta2.html" class="btn-oferta">Más información</a>
+                </div>
+            </div>           
+        </section>
+
+        <section class="contenedor-index">
+            <p>Compra tus productos favoritos y recíbelos rápidamente en casa.</p>
+            <div class="centro-pantalla">
+                <a href="productos.html" class="productos-btn">Ver Productos</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Supermercado Online © 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
